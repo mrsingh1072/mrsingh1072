@@ -197,7 +197,7 @@ I'm a passionate **Software Developer** who enjoys building modern applications,
 
 <div align="center">
 
-<img width="80%" src="https://github-profile-trophy.vercel.app/?username=mrsingh1072&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10&rank=-C,-B,-UNKNOWN" alt="GitHub Achievements"/>
+<img width="85%" src="https://github-profile-trophy.vercel.app/?username=mrsingh1072&theme=flat&column=5&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
 
 </div>
 
