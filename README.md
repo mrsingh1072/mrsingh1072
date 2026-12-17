@@ -116,6 +116,37 @@ I'm a passionate **Software Developer** who enjoys building modern applications,
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
+### 🧠 Generative AI & LLM Engineering
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7C3AED?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+
+### ⚡ AI Agents & LLM Applications
+
+![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-7C3AED?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-2563EB?style=for-the-badge)
+![Multi Agent Systems](https://img.shields.io/badge/Multi_Agent_Systems-0891B2?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-9333EA?style=for-the-badge)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-059669?style=for-the-badge)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-181717?style=for-the-badge)
+![Fine Tuning](https://img.shields.io/badge/LLM_Fine_Tuning-EA580C?style=for-the-badge)
+
+### 🗄️ Vector Databases & Semantic Search
+
+![ChromaDB](https://img.shields.io/badge/ChromaDB-F59E0B?style=for-the-badge)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Vector_Embeddings-6366F1?style=for-the-badge)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-0891B2?style=for-the-badge)
+
 ### 🛠️ Developer Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
