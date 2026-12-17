@@ -156,19 +156,21 @@ I'm a passionate **Software Developer** who enjoys building modern applications,
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+<!-- ================= FEATURED PROJECTS ================= -->
 
 # 🚀 Featured Projects
 
 | Project | Description | Domain |
 | :--- | :--- | :--- |
-| 💰 **MoneyMatrix** | Personal finance dashboard for managing finances and visualizing financial insights. | Full Stack / FinTech |
-| 🚗 **Vehicle Rental System** | Vehicle booking and rental management platform. | Full Stack |
-| 🧠 **Alzheimer Detection** | AI-based medical prediction system exploring Alzheimer's detection. | AI / ML |
+| 🤖 **[RepoLens AI](https://github.com/mrsingh1072/RepoLens-AI)** | AI-powered repository analysis platform for understanding codebases and generating intelligent insights. | Generative AI / LLM |
+| 🎓 **[Shiksha Hub](https://github.com/mrsingh1072/Shiksha-Hub)** | Digital education platform designed to enhance learning and accessibility. | EdTech / Full Stack |
+| 🏠 **[Apna Ghar](https://github.com/mrsingh1072/property-search-hub)** | Modern real estate platform for property search and discovery. | Real Estate / Full Stack |
+| 🚛 **[Trimurti Transport](https://github.com/mrsingh1072/trimurti-transport)** | Digital business platform for transportation and logistics services. | Logistics / Web Development |
 
 <div align="center">
 
-[![Explore Projects](https://img.shields.io/badge/Explore_All_My_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrsingh1072?tab=repositories)
+[![Explore All Projects](https://img.shields.io/badge/Explore_All_My_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrsingh1072?tab=repositories)
+[![Visit My Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-iota-one-b5xg2kawml.vercel.app/)
 
 </div>
 
