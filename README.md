@@ -191,13 +191,17 @@ I'm a passionate **Software Developer** who enjoys building modern applications,
 </div>
 ---
 
-<!-- ================= ACHIEVEMENTS ================= -->
+<!-- ================= DEVELOPER INSIGHTS ================= -->
 
-## 🏆 GitHub Achievements
+## 🏆 Developer Insights
 
 <div align="center">
 
-<img width="85%" src="https://github-profile-trophy.vercel.app/?username=mrsingh1072&theme=flat&column=5&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mrsingh1072&theme=tokyonight"/>
+
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mrsingh1072&theme=tokyonight"/>
+
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrsingh1072&theme=tokyonight&utcOffset=5.5"/>
 
 </div>
 
