@@ -178,28 +178,17 @@ I'm a passionate **Software Developer** who enjoys building modern applications,
 
 <!-- ================= GITHUB STATS ================= -->
 
-# 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrsingh1072&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&border_radius=12" alt="GitHub Stats"/>
+<img width="32%" src="https://github-readme-stats.vercel.app/api?username=mrsingh1072&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrsingh1072&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&border_radius=12" alt="Top Languages"/>
+<img width="32%" src="https://streak-stats.demolab.com?user=mrsingh1072&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=mrsingh1072&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak"/>
-
-</div>
-
-<!-- ================= CONTRIBUTION GRAPH ================= -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrsingh1072&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Contribution Graph"/>
+<img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrsingh1072&theme=tokyonight&hide_border=true&layout=compact&langs_count=6&border_radius=8" alt="Top Languages"/>
 
 </div>
-
 ---
 
 <!-- ================= TROPHIES ================= -->
