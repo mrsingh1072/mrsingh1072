@@ -1,88 +1,283 @@
-# 💫 About Me:
-🚀 Building scalable full-stack web applications  
-💡 Focused on solving real-world problems through code  
-📈 Currently improving DSA & system design fundamentals  
-🔭 Working on: Full-stack projects and backend systems  
-👯 Open to collaborate on: Open-source & React-based apps  
-🤝 Looking for help with: Backend optimization & architecture  
-💬 Ask me about: JavaScript, Git/GitHub, and college projects  
-⚡ Fun fact: I turn coffee into clean, working code ☕💻  
+<!-- ================= HEADER ================= -->
 
+<div align="center">
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:00D9FF&height=220&section=header&text=Saurabh%20Singh&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=18"/>
 
-# 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/mr.singh1072) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@mr__singh1072) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Saurabh singh) 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Mrsingh1072) 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=700&lines=Full+Stack+Developer;Building+Scalable+Web+Applications;Backend+%26+System+Design+Enthusiast;Open+Source+Contributor;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
+</a>
 
----
+<br/>
 
-# 🚀 Featured Projects:
-- 💰 **MoneyMatrix** – Personal Finance Dashboard (Full-stack)
-- 🚗 **Vehicle Rental System** – Booking & management platform
-- 🧠 **Alzheimer Detection** – AI-based medical prediction system
+<img src="https://komarev.com/ghpvc/?username=mrsingh1072&label=PROFILE+VIEWS&color=6C63FF&style=for-the-badge" />
 
----
+<a href="https://github.com/mrsingh1072?tab=followers">
+  <img src="https://img.shields.io/github/followers/mrsingh1072?label=Followers&style=for-the-badge&color=00D9FF&labelColor=0D1117"/>
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) 
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) 
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) 
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) 
-![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) 
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<img src="https://img.shields.io/github/stars/mrsingh1072?style=for-the-badge&color=6C63FF&labelColor=0D1117"/>
+
+</div>
+
+<!-- ================= ABOUT ME ================= -->
+
+## ⚡ About Me
+
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+- 🚀 Building scalable full-stack web applications.
+- 💡 Passionate about solving real-world problems.
+- 🌱 Currently learning **DSA & System Design**.
+- 🔭 Working on **Full Stack & Backend Systems**.
+- 🧠 Exploring **Artificial Intelligence & Machine Learning**.
+- 🤝 Open to collaborating on innovative projects.
+- 💬 Ask me about **JavaScript, React, Python & Git**.
+- ☕ Turning coffee into clean, working code.
+
+<br clear="both"/>
+
+<div align="center">
+
+### 💭 Developer Philosophy
+
+*"First, solve the problem. Then, write the code."*
+
+</div>
 
 ---
 
-# 📊 GitHub Stats:
+<!-- ================= SOCIALS ================= -->
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/mrsingh1072">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/mr__singh1072">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://x.com/Mrsingh1072">
+<img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://discord.com/users/YOUR_DISCORD_ID">
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Technologies & Tools
+
+<div align="center">
+
+### 👨‍💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python&theme=dark"/>
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,threejs&theme=dark"/>
+
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,flask&theme=dark"/>
+
+### 🗄️ Database & Cloud
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,gcp&theme=dark"/>
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+
+### 🔧 Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,powershell&theme=dark"/>
+
+</div>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">💰 MoneyMatrix</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mrsingh1072&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrsingh1072&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://img.shields.io/badge/Full%20Stack-FinTech-6C63FF?style=for-the-badge"/>
+</p>
+
+A personal finance dashboard designed to simplify financial management and provide meaningful insights into personal finances.
+
+<p align="center">
+<a href="https://github.com/mrsingh1072?tab=repositories">
+<img src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🚗 Vehicle Rental System</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Full%20Stack-Management-00D9FF?style=for-the-badge"/>
+</p>
+
+A vehicle booking and management platform designed to streamline rental operations and improve the customer experience.
+
+<p align="center">
+<a href="https://github.com/mrsingh1072?tab=repositories">
+<img src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+<h3 align="center">🧠 Alzheimer Detection</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-Healthcare-FF6F00?style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mrsingh1072&theme=tokyonight&hide_border=true" height="180"/>
+An AI-based medical prediction project exploring machine learning techniques for Alzheimer's detection.
 </p>
 
+<p align="center">
+<a href="https://github.com/mrsingh1072?tab=repositories">
+<img src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/mrsingh1072?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Projects-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
 ---
-## 🕹️ Contribution Pacman
 
-![pacman gif](https://raw.githubusercontent.com/mrsingh1072/mrsingh1072/output/pacman-contribution-graph.svg)
+<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrsingh1072&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=6C63FF&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrsingh1072&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=mrsingh1072&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=00D9FF&currStreakLabel=00D9FF"/>
+
+</div>
 
 ---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- ================= TROPHIES ================= -->
 
-this is my readme 41
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=mrsingh1072&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6"/>
+
+</div>
+
+---
+
+<!-- ================= ACTIVITY GRAPH ================= -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrsingh1072&bg_color=0D1117&color=00D9FF&line=6C63FF&point=FFFFFF&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+<!-- ================= PACMAN ================= -->
+
+## 🕹️ Watch My Contributions Get Eaten!
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrsingh1072/mrsingh1072/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrsingh1072/mrsingh1072/output/pacman-contribution-graph.svg">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/mrsingh1072/mrsingh1072/output/pacman-contribution-graph.svg">
+</picture>
+
+</div>
+
+---
+
+<!-- ================= QUOTE ================= -->
+
+## ✨ Random Developer Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
+</div>
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+**Let's connect, collaborate and build something amazing.**
+
+<img src="https://img.shields.io/badge/Open%20To-Collaboration-00D9FF?style=for-the-badge"/>
+
+<br/><br/>
+
+⭐ **If you like my projects, consider giving them a star!**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:00D9FF&height=120&section=footer"/>
+
+</div>
