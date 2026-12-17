@@ -44,6 +44,11 @@ I'm a passionate **Software Developer** who enjoys building modern applications,
 <br clear="both"/>
 
 <!-- ================= SOCIALS ================= -->
+<p align="center">
+  <a href="https://portfolio-iota-one-b5xg2kawml.vercel.app/">
+    <img src="https://img.shields.io/badge/✦_VISIT_MY_PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
 
 ## 🌐 Connect With Me
 
